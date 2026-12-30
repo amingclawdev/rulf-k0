@@ -1,0 +1,41 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "begin",
+  "name": "Begin",
+  "meaning": "Input rounds. Allow 1 to 9223372036854775807 inclusive. Writes bank = {\"round\":0,\"accepted\":0,\"slots\":{}}. Outputs go (text start if allowed, invalid otherwise), empty (an empty record), negative (false). If invalid, exit invalid before observation with final equal to the initial bank, report empty and accepted false. The accepted integer denotes the most recent adopted round.",
+  "inputs": [
+   {
+    "name": "rounds",
+    "type": "integer",
+    "meaning": "Number of batches to observe."
+   }
+  ],
+  "outputs": [
+   {
+    "name": "go",
+    "type": "text",
+    "meaning": "Routing outcome for this step."
+   },
+   {
+    "name": "empty",
+    "type": "record",
+    "meaning": "Empty report when a batch cannot be requested."
+   },
+   {
+    "name": "negative",
+    "type": "boolean",
+    "meaning": "No adoption at initialization."
+   }
+  ],
+  "members": [
+   {
+    "name": "bank",
+    "type": "record",
+    "meaning": "Current round, last adopted round and that round’s accepted slots for this task.",
+    "access": "write"
+   }
+  ]
+ }
+}

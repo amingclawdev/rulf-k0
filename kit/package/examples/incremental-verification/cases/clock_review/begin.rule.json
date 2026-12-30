@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "new_bank",
+      "inputs": {
+        "rounds": 1
+      },
+      "outputs": {
+        "go": "start",
+        "empty": {},
+        "negative": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    },
+    {
+      "id": "max_rounds",
+      "inputs": {
+        "rounds": 9223372036854775807
+      },
+      "outputs": {
+        "go": "start",
+        "empty": {},
+        "negative": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    },
+    {
+      "id": "no_rounds",
+      "inputs": {
+        "rounds": 0
+      },
+      "outputs": {
+        "go": "invalid",
+        "empty": {},
+        "negative": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    },
+    {
+      "id": "negative_rounds",
+      "inputs": {
+        "rounds": -1
+      },
+      "outputs": {
+        "go": "invalid",
+        "empty": {},
+        "negative": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    }
+  ]
+}

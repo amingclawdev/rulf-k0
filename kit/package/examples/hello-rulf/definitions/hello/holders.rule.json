@@ -1,0 +1,16 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "rule",
+  "definition": {
+    "id": "holders",
+    "name": "Appointments",
+    "meaning": "No ordinary authorizations are needed for this read-only example.",
+    "inputs": [],
+    "outputs": [],
+    "governs": {
+      "format": "rf-appointments/1",
+      "package": "hello",
+      "appointments": {}
+    }
+  }
+}

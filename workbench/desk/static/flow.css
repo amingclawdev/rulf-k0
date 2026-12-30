@@ -1,0 +1,66 @@
+.rulf-flow {
+  display: block;
+  flex: none;
+  max-width: none;
+  user-select: none;
+  font-family: inherit;
+  color: #17263d;
+}
+.rulf-flow .rf-edge path {
+  fill: none;
+  stroke: #95a6bf;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+.rulf-flow .rf-condition {
+  fill: #536783;
+  font-size: 11.5px;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+.rulf-flow .rf-active path { stroke: #2659dc; stroke-width: 2; }
+.rulf-flow .rf-active .rf-condition { fill: #204fc7; font-weight: 650; }
+.rulf-flow .rf-end rect { fill: #f2f5fa; stroke: #c4cfde; }
+.rulf-flow .rf-end path { fill: #8393a9; }
+.rulf-flow .rf-end-label { fill: #475970; text-anchor: middle; font-size: 12px; font-weight: 600; }
+.rulf-flow .rf-start rect { fill: #eaf1ff; stroke: #b4c9fb; }
+.rulf-flow .rf-start text, .rulf-flow .rf-start path { fill: #2659dc; }
+.rulf-flow .rf-step { cursor: pointer; outline: none; }
+.rulf-flow .rf-step > :not(.rf-box) { pointer-events: none; }
+.rulf-flow .rf-rule { --rf-ink: #127462; --rf-tint: #e3f5ef; }
+.rulf-flow .rf-call { --rf-ink: #2659dc; --rf-tint: #e8efff; }
+.rulf-flow .rf-agent { --rf-ink: #986013; --rf-tint: #fff2d8; }
+.rulf-flow .rf-box {
+  fill: #fff;
+  stroke: #c3cfe0;
+  stroke-width: 1.1;
+  filter: drop-shadow(0 2px 2px rgb(25 51 85 / 7%));
+}
+.rulf-flow .rf-id { fill: #17263d; font-size: 14px; font-weight: 650; }
+.rulf-flow .rf-note { fill: var(--rf-ink); font-size: 11.5px; font-weight: 500; }
+.rulf-flow .rf-note.rf-long { font-size: 11px; }
+.rulf-flow .rf-tile { fill: var(--rf-tint); }
+.rulf-flow .rf-icon, .rulf-flow .rf-review {
+  fill: none;
+  stroke: var(--rf-ink);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rulf-flow .rf-review { stroke: #687e9b; stroke-width: 1.35; }
+.rulf-flow .rf-count { fill: #687e9b; font-size: 9px; font-weight: 700; }
+.rulf-flow .rf-step:hover .rf-box { stroke: #7398ee; stroke-width: 1.5; }
+.rulf-flow .rf-step[aria-pressed="true"] .rf-box {
+  stroke: #2659dc;
+  stroke-width: 2;
+  fill: #f5f8ff;
+  filter: drop-shadow(0 2px 4px rgb(38 89 220 / 18%));
+}
+.rulf-flow .rf-step:focus-visible .rf-box {
+  stroke: #143987;
+  stroke-width: 2;
+  stroke-dasharray: 5 2;
+}

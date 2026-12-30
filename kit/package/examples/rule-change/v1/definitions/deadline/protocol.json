@@ -1,0 +1,22 @@
+{
+  "format": "rf-protocol/2",
+  "kind": "protocol",
+  "id": "deadline",
+  "version": 1,
+  "name": "Assess a recorded duration",
+  "meaning": "Assess a recorded duration.",
+  "protocols": [],
+  "processes": [
+    "assess"
+  ],
+  "rules": [
+    "holders",
+    "meets"
+  ],
+  "public": [
+    "assess"
+  ],
+  "requires": {
+    "deadline/holders.rule.json": "cc720a324af5727c74f00b41fb209465e50885fadb5f14831028fa4b418d3ccc"
+  }
+}

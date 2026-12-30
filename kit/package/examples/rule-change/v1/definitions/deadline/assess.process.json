@@ -1,0 +1,68 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "process",
+  "definition": {
+    "id": "assess",
+    "version": 1,
+    "name": "Assess",
+    "meaning": "Assess a recorded duration using the current rule.",
+    "inputs": [
+      {
+        "name": "elapsed_ms",
+        "type": "integer",
+        "meaning": "Recorded duration in milliseconds."
+      }
+    ],
+    "outputs": [
+      {
+        "name": "passed",
+        "type": "boolean",
+        "meaning": "Whether the recorded duration meets the deadline."
+      }
+    ],
+    "exits": [
+      "done"
+    ],
+    "entry": "test",
+    "output_sources": {
+      "passed": {
+        "ref": "test.outputs.passed"
+      }
+    },
+    "routes": [
+      {
+        "from": "test",
+        "to": "exit:done"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "name": "Test",
+      "meaning": "Apply the bound rule to the supplied input.",
+      "role": "system",
+      "expansion": "rule",
+      "rule": "deadline/meets.rule.json",
+      "inputs": [
+        {
+          "name": "elapsed_ms",
+          "type": "integer",
+          "meaning": "Recorded duration in milliseconds."
+        }
+      ],
+      "outputs": [
+        {
+          "name": "passed",
+          "type": "boolean",
+          "meaning": "Whether the recorded duration meets the deadline."
+        }
+      ],
+      "sources": {
+        "elapsed_ms": {
+          "ref": "assess.inputs.elapsed_ms"
+        }
+      }
+    }
+  ]
+}

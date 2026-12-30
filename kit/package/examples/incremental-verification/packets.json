@@ -1,0 +1,2996 @@
+{
+ "plan": {
+  "ids": [
+   "east",
+   "west",
+   "north"
+  ],
+  "lines": 3,
+  "rounds": 20
+ },
+ "rounds": [
+  {
+   "name": "initial",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 5000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 7000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "identical",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 5000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 7000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "threshold_only",
+   "action": "adopt",
+   "packet": {
+    "limit": 3000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 5000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 7000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "one_part_hold",
+   "action": "hold",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "same_after_hold",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "new_limit_equal",
+   "action": "adopt",
+   "packet": {
+    "limit": 3000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "new_environment_stale_ticket",
+   "action": "old_ticket",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "same_after_stale_ticket",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "one_ns_late",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 5000000001,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "repeat_failed",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 5000000001,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "back_to_last_adopted",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "lost_reply",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "duplicate_reply",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "no_trailer",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "extra_bytes",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "reversed_pair",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "short_work",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "exit_nonzero",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 7,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "boolean_duration",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": true,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "last_good_again",
+   "action": "adopt",
+   "packet": {
+    "limit": 5000000000,
+    "parts": [
+     {
+      "id": "east",
+      "env": "batch-2",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 1000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 3000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "west",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 2000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 2000000007,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 3000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 5000000014,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 1000000000,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     },
+     {
+      "id": "north",
+      "env": "batch-1",
+      "rows": [
+       {
+        "line": 1,
+        "sent": 0,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 1,
+        "nanoseconds": 1,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 2,
+        "sent": 8,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 2,
+        "nanoseconds": 2,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "line": 3,
+        "sent": 17,
+        "bytes": 12,
+        "calls": true
+       },
+       {
+        "line": 3,
+        "nanoseconds": 3,
+        "bytes": 14,
+        "own": 7
+       },
+       {
+        "ended": 0,
+        "bytes at most": 2048,
+        "more": 0
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

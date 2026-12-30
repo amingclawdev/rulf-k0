@@ -1,0 +1,1 @@
+{"cases":[{"id":"r_ind_accept","inputs":{},"steps":{"decide":{"decision":"accept"}},"exit":"end"},{"id":"r_ind_return","inputs":{},"steps":{"decide":{"decision":"return"}},"exit":"end"}]}

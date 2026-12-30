@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Run the self-contained K0 preview without installing a Python package."""
+import sys
+import os
+if sys.flags.optimize or not (sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode):
+    os.execv(sys.executable, [sys.executable, "-IBS", *sys.argv])
+
+import argparse
+import hashlib
+import json
+import platform
+from pathlib import Path
+import runpy
+import sqlite3
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+NAMES = ("hello-rulf", "rule-change", "incremental-verification")
+
+
+def integrity():
+    files = {}
+    for line in (ROOT / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
+        sha, path = line.split("  ", 1)
+        if not path or Path(path).is_absolute() or ".." in Path(path).parts:
+            raise ValueError("Invalid relative path in package manifest")
+        f = ROOT / path
+        if (f.resolve() != f or not f.is_relative_to(ROOT) or path in files or
+                hashlib.sha256(f.read_bytes()).hexdigest() != sha):
+            raise ValueError(f"Package integrity check failed: {path}")
+        files[path] = sha
+    for p in ROOT.rglob("*"):
+        if p.is_symlink() or (not p.is_dir() and p != ROOT / "SHA256SUMS"
+                              and p.relative_to(ROOT).as_posix() not in files):
+            raise ValueError(f"Unexpected entry in package: {p.name}. Extract a fresh copy.")
+    print("Package checksums matched for", len(files), "files.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="action", required=True)
+    sub.add_parser("check", help="verify package contents and report the current runtime")
+    demo = sub.add_parser("demo", help="start the selected example in a fresh in-memory K0")
+    demo.add_argument("name", choices=(*NAMES, "all"))
+    demo.add_argument("--out", type=Path, help="new output directory outside this package")
+    args = parser.parse_args()
+    integrity()
+    if sys.implementation.name != "cpython" or sys.version_info < (3, 11) or os.name != "posix":
+        raise SystemExit("This preview needs CPython on a supported POSIX host. See README.md.")
+    origin = json.loads((ROOT / "kernel/SOURCE.json").read_bytes())
+    for key, h in origin["files"].items():
+        if hashlib.sha256((ROOT / "kernel" / key).read_bytes()).hexdigest() != h:
+            raise ValueError("Wrong kernel file: " + key)
+    print("K0 source snapshot", origin["upstream_manifest_sha256"][:16],
+          "| CPython", platform.python_version(), "| SQLite", sqlite3.sqlite_version)
+    if args.action == "check":
+        return
+    os.umask(0o077)
+    if Path(tempfile.gettempdir()).resolve().is_relative_to(ROOT):
+        raise ValueError("Choose a TMPDIR outside this package.")
+    if args.out is None:
+        out = Path(tempfile.mkdtemp(prefix="rulf-demo-")).resolve()
+    else:
+        out = args.out.resolve()
+        if out.is_relative_to(ROOT):
+            raise ValueError("Choose a fresh output directory outside the package")
+        out.mkdir(parents=True, exist_ok=False)
+    print("Evidence:", out, flush=True)
+    sys.path[:0] = [str(ROOT / "kernel/src"), str(ROOT / "tools")]
+    from station import Station, save
+    for name in NAMES if args.name == "all" else [args.name]:
+        dest = out / name if args.name == "all" else out
+        if dest != out:
+            dest.mkdir()
+        print("\n" + name, flush=True)
+        run = runpy.run_path(str(ROOT / "examples" / name / "demo.py"))["run"]
+        site = Station(dest)
+        try:
+            run(site)
+        finally:
+            site.close()
+    save(out / "completed.json", dict(example=args.name, python=platform.python_version(),
+         sqlite=sqlite3.sqlite_version, snapshot=origin["upstream_manifest_sha256"],
+         package_manifest=hashlib.sha256((ROOT / "SHA256SUMS").read_bytes()).hexdigest()))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, OSError, RuntimeError) as exc:
+        raise SystemExit("Stopped: " + str(exc)) from exc

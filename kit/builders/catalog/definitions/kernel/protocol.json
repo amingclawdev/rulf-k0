@@ -1,0 +1,1 @@
+{"format":"rf-kernel/1","id":"kernel","kind":"protocol","meaning":"Grow and create contracts with declared review gates.","name":"Kernel","processes":[],"protocols":["role","update"],"public":["role"],"rules":[],"version":1}

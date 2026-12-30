@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "simple_name",
+      "inputs": {"name": "Ada"},
+      "outputs": {"greeting": "Hello, Ada!"},
+      "exit": "done"
+    },
+    {
+      "id": "empty_name",
+      "inputs": {"name": ""},
+      "outputs": {"greeting": "Hello, !"},
+      "exit": "done"
+    },
+    {
+      "id": "preserve_spaces",
+      "inputs": {"name": " Lee "},
+      "outputs": {"greeting": "Hello,  Lee !"},
+      "exit": "done"
+    },
+    {
+      "id": "preserve_combining_accent",
+      "inputs": {"name": "Jose\u0301"},
+      "outputs": {"greeting": "Hello, Jose\u0301!"},
+      "exit": "done"
+    }
+  ]
+}

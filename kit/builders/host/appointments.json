@@ -1,0 +1,32 @@
+{
+  "namespace": "user",
+  "targets": [
+    {"rule": "limit", "process": "check", "step": "evaluate"}
+  ],
+  "writer": "agent:scribe",
+  "attach": "agent:cases",
+  "verify": "agent:analyst",
+  "publish": "person:publisher",
+  "holders": {
+    "independent_review": "agent:reviewer",
+    "person_review": "person:owner"
+  },
+  "launch": "dispatch/launch.process.json",
+  "expand": "workshop/layers/api/expand.process.json",
+  "update": "workshop/revisions/update.process.json",
+  "grow": "kernel/update/grow.process.json",
+  "merge": "workshop/merging/merge.process.json",
+  "create": "kernel/update/create.process.json",
+  "independent_review": "kernel/role/independent_review.process.json",
+  "writer_sources": {
+    "workshop/layers/api/expand.process.json": {"write": "plan.outputs.plan"},
+    "workshop/revisions/update.process.json": {"write": "build.outputs.proposal"}
+  },
+  "hand_back": {
+    "kernel/update/grow.process.json#submit_layer": "agent:author",
+    "kernel/update/grow.process.json#judge": "agent:author",
+    "workshop/revisions/update.process.json#assess": "agent:analyst",
+    "workshop/merging/merge.process.json#tag": "agent:author",
+    "workshop/merging/merge.process.json#propose": "agent:author"
+  }
+}

@@ -1,0 +1,1 @@
+{"format":"rf-kernel/1","id":"role","kind":"protocol","meaning":"Independent review and optional human review of covered work.","name":"Role","processes":["independent_review","person_review"],"protocols":[],"public":["independent_review","person_review"],"rules":[],"version":0}

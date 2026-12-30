@@ -1,0 +1,36 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "sumup",
+  "name": "Sumup",
+  "meaning": "Inputs ids and meta, reads work. Outputs report, which contains all meta fields plus invalid (list of absent or invalid slot ids), late (list of valid slot ids with peak strictly greater than limit), passed (boolean, iff meta.ok and neither list nonempty and no todo and exactly the plan's slot keys). Both lists in plan order. Only already validated internal slot values ever reach this rule in track.",
+  "inputs": [
+   {
+    "name": "ids",
+    "type": "list",
+    "meaning": "Nonempty ordered list of distinct part ids."
+   },
+   {
+    "name": "meta",
+    "type": "record",
+    "meaning": "Basis of this assessment and the reused and changed ids."
+   }
+  ],
+  "outputs": [
+   {
+    "name": "report",
+    "type": "record",
+    "meaning": "The full assessment and its basis."
+   }
+  ],
+  "members": [
+   {
+    "name": "work",
+    "type": "record",
+    "meaning": "Uncommitted slots and the remaining ordered list of ids.",
+    "access": "read"
+   }
+  ]
+ }
+}

@@ -1,0 +1,576 @@
+{
+  "cases": [
+    {
+      "id": "adopt_and_continue",
+      "inputs": {
+        "rounds": 2,
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+      },
+      "before": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": true,
+        "go": "again"
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "wrong_ticket",
+      "inputs": {
+        "rounds": 2,
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "explicit_hold",
+      "inputs": {
+        "rounds": 3,
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "hold",
+        "ticket": "e564705c105b3fbb0dca7d32803fcee59bfaa4b71b79fa62746b37caff65b69f"
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "again"
+      },
+      "after": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "failure_keeps_prior",
+      "inputs": {
+        "rounds": 2,
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "d2ea43bac81d0e2727262f747836d4a3c8fe7105c5d4e3ff6b77b9fbacaeda72",
+          "ok": true,
+          "limit": 7,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [
+            "z",
+            "a"
+          ],
+          "passed": false
+        },
+        "vote": "adopt",
+        "ticket": "acd200f5995be14c59be41a0463e2504c18f137097d0c406f6cbda0b056bde57"
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "stale_base",
+      "inputs": {
+        "rounds": 2,
+        "report": {
+          "round": 2,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "2c1a679f08359e64aff8eb250c8ea4f9e1dd4eb7e625654c5590b64daf0682a6"
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "no_rounds_available",
+      "inputs": {
+        "rounds": 0,
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+      },
+      "before": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    },
+    {
+      "id": "negative_round_budget",
+      "inputs": {
+        "rounds": -1,
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+      },
+      "before": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        }
+      }
+    },
+    {
+      "id": "rounds_exhausted",
+      "inputs": {
+        "rounds": 1,
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "vote": "adopt",
+        "ticket": "e564705c105b3fbb0dca7d32803fcee59bfaa4b71b79fa62746b37caff65b69f"
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "accepted": false,
+        "go": "done"
+      },
+      "after": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

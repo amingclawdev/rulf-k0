@@ -1,0 +1,57 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "settle",
+  "name": "Settle",
+  "meaning": "Inputs rounds, report, vote, ticket. Reads bank and work, writes bank. Advance round by one. Adopt only if the new round lies in the positive signed 64-bit range through rounds, rounds is a positive signed 64-bit integer, vote adopt, ticket matches digest(report), report.passed true, report.round equals that new round and report.base equals bank.accepted. Otherwise retain old accepted number and slots. On adoption take current work.slots and new accepted round number. Output accepted (boolean) and go (text again if new round < rounds else done). The process goes to observe on again. No gate, retry or change of task authority. Reuse is limited to checks of exact same evidence and this same task. All raw observations and the final report must remain separately reproducible.",
+  "inputs": [
+   {
+    "name": "rounds",
+    "type": "integer",
+    "meaning": "Number of batches to observe."
+   },
+   {
+    "name": "report",
+    "type": "record",
+    "meaning": "The full assessment and its basis."
+   },
+   {
+    "name": "vote",
+    "type": "text",
+    "meaning": "The custodian’s explicit decision."
+   },
+   {
+    "name": "ticket",
+    "type": "text",
+    "meaning": "Digest of the complete report submitted for decision."
+   }
+  ],
+  "outputs": [
+   {
+    "name": "accepted",
+    "type": "boolean",
+    "meaning": "Whether this decision advanced the adopted baseline."
+   },
+   {
+    "name": "go",
+    "type": "text",
+    "meaning": "Routing outcome for this step."
+   }
+  ],
+  "members": [
+   {
+    "name": "bank",
+    "type": "record",
+    "meaning": "Current round, last adopted round and that round’s accepted slots for this task.",
+    "access": "change"
+   },
+   {
+    "name": "work",
+    "type": "record",
+    "meaning": "Uncommitted slots and the remaining ordered list of ids.",
+    "access": "read"
+   }
+  ]
+ }
+}

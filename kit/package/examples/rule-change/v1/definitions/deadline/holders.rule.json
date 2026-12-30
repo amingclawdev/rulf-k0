@@ -1,0 +1,32 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "rule",
+  "definition": {
+    "id": "holders",
+    "name": "Appointments",
+    "meaning": "Only the named actors may perform the listed library operations.",
+    "inputs": [],
+    "outputs": [],
+    "governs": {
+      "format": "rf-appointments/1",
+      "package": "deadline",
+      "appointments": {
+        "write": {
+          "deadline/meets.rule.json": "agent:editor"
+        },
+        "attach": {
+          "deadline/meets.rule.json": "agent:installer",
+          "deadline/assess.process.json": "agent:installer"
+        },
+        "verify": {
+          "deadline/meets.rule.json": "agent:checker",
+          "deadline/assess.process.json#test": "agent:checker",
+          "deadline/assess.process.json": "agent:checker"
+        },
+        "publish": {
+          "deadline": "person:publisher"
+        }
+      }
+    }
+  }
+}

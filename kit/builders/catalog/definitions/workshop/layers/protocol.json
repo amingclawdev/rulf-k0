@@ -1,0 +1,1 @@
+{"format":"rf-kernel/1","id":"layers","kind":"protocol","meaning":"The layers of the externally addressed expand: its private rules, kept together, and the public protocol through which the expand is reached.","name":"Layers","processes":[],"protocols":["api"],"public":["api"],"rules":["plan","decide_plan","check_written","pending"],"version":1}

@@ -1,0 +1,68 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "process",
+  "definition": {
+    "id": "welcome",
+    "version": 1,
+    "name": "Welcome",
+    "meaning": "Greet a visitor using the current rule.",
+    "inputs": [
+      {
+        "name": "name",
+        "type": "text",
+        "meaning": "The supplied name, exactly as typed."
+      }
+    ],
+    "outputs": [
+      {
+        "name": "greeting",
+        "type": "text",
+        "meaning": "A greeting addressed to the visitor."
+      }
+    ],
+    "exits": [
+      "done"
+    ],
+    "entry": "say",
+    "output_sources": {
+      "greeting": {
+        "ref": "say.outputs.greeting"
+      }
+    },
+    "routes": [
+      {
+        "from": "say",
+        "to": "exit:done"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "say",
+      "name": "Say",
+      "meaning": "Apply the bound rule to the supplied input.",
+      "role": "system",
+      "expansion": "rule",
+      "rule": "hello/greet.rule.json",
+      "inputs": [
+        {
+          "name": "name",
+          "type": "text",
+          "meaning": "The supplied name, exactly as typed."
+        }
+      ],
+      "outputs": [
+        {
+          "name": "greeting",
+          "type": "text",
+          "meaning": "A greeting addressed to the visitor."
+        }
+      ],
+      "sources": {
+        "name": {
+          "ref": "welcome.inputs.name"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "format": "rf-protocol/2",
+  "kind": "protocol",
+  "id": "hello",
+  "version": 1,
+  "name": "Greet a visitor",
+  "meaning": "Greet a visitor.",
+  "protocols": [],
+  "processes": [
+    "welcome"
+  ],
+  "rules": [
+    "greet",
+    "holders"
+  ],
+  "public": [
+    "welcome"
+  ],
+  "requires": {
+    "hello/holders.rule.json": "cc720a324af5727c74f00b41fb209465e50885fadb5f14831028fa4b418d3ccc"
+  }
+}

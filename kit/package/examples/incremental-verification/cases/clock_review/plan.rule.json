@@ -1,0 +1,625 @@
+{
+  "cases": [
+    {
+      "id": "fresh",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "packet": {
+          "limit": 11,
+          "parts": [
+            {
+              "id": "z",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 11,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 4,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            },
+            {
+              "id": "a",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 0,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 8,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      },
+      "outputs": {
+        "go": "check",
+        "meta": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ]
+        }
+      },
+      "after": {
+        "work": {
+          "slots": {},
+          "todo": [
+            "z",
+            "a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "threshold_only",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "packet": {
+          "limit": 7,
+          "parts": [
+            {
+              "id": "z",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 11,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 4,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            },
+            {
+              "id": "a",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 0,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 8,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      },
+      "outputs": {
+        "go": "sum",
+        "meta": {
+          "round": 2,
+          "base": 1,
+          "evidence": "d2ea43bac81d0e2727262f747836d4a3c8fe7105c5d4e3ff6b77b9fbacaeda72",
+          "ok": true,
+          "limit": 7,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": []
+        }
+      },
+      "after": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      }
+    },
+    {
+      "id": "one_context_changed",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "packet": {
+          "limit": 11,
+          "parts": [
+            {
+              "id": "z",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 11,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 4,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            },
+            {
+              "id": "a",
+              "env": "meter-v2",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 0,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 8,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "bank": {
+          "round": 2,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      },
+      "outputs": {
+        "go": "check",
+        "meta": {
+          "round": 3,
+          "base": 1,
+          "evidence": "9c91919ee7b495e0a1eecc54d8c56c7f338a677d3a9e7ffca09e363034939dc9",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z"
+          ],
+          "changed": [
+            "a"
+          ]
+        }
+      },
+      "after": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            }
+          },
+          "todo": [
+            "a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "defer_bad_trailer",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "packet": {
+          "limit": 10,
+          "parts": [
+            {
+              "id": "z",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 11,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 4,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            },
+            {
+              "id": "a",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 0,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 8,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      },
+      "outputs": {
+        "go": "check",
+        "meta": {
+          "round": 1,
+          "base": 0,
+          "evidence": "6a658677d22e2d8626f7c89f52948a2a05b4d4c51d1f52633e4d279c61cc6945",
+          "ok": true,
+          "limit": 10,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ]
+        }
+      },
+      "after": {
+        "work": {
+          "slots": {},
+          "todo": [
+            "z",
+            "a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wrong_part_order",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "packet": {
+          "limit": 11,
+          "parts": [
+            {
+              "id": "a",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 0,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 8,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            },
+            {
+              "id": "z",
+              "env": "meter-v1",
+              "rows": [
+                {
+                  "line": 1,
+                  "sent": 40,
+                  "bytes": 8,
+                  "calls": false
+                },
+                {
+                  "line": 1,
+                  "nanoseconds": 11,
+                  "bytes": 5,
+                  "own": 1
+                },
+                {
+                  "line": 2,
+                  "sent": 65,
+                  "bytes": 6,
+                  "calls": true
+                },
+                {
+                  "line": 2,
+                  "nanoseconds": 4,
+                  "bytes": 7,
+                  "own": 2
+                },
+                {
+                  "ended": 0,
+                  "bytes at most": 12,
+                  "more": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        }
+      },
+      "outputs": {
+        "go": "sum",
+        "meta": {
+          "round": 2,
+          "base": 1,
+          "evidence": "df8b9e870b832949290848e2d0fd0d514fcf1efb1c28b665b413544b2f0b50a1",
+          "ok": false,
+          "limit": 0,
+          "reused": [],
+          "changed": []
+        }
+      },
+      "after": {
+        "work": {
+          "slots": {},
+          "todo": []
+        }
+      }
+    }
+  ]
+}

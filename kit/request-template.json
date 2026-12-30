@@ -1,0 +1,98 @@
+{
+  "request": {
+    "parent": "user",
+    "protocols": [],
+    "rules": [
+      {
+        "public": true,
+        "definition": {
+          "id": "limit",
+          "name": "Your rule",
+          "meaning": "Describe the criterion and its boundaries.",
+          "inputs": [
+            {
+              "name": "value",
+              "type": "integer",
+              "meaning": "Describe the input."
+            }
+          ],
+          "outputs": [
+            {
+              "name": "matches",
+              "type": "boolean",
+              "meaning": "Describe the output."
+            }
+          ]
+        }
+      }
+    ],
+    "processes": [
+      {
+        "public": true,
+        "definition": {
+          "id": "check",
+          "name": "Your check",
+          "meaning": "Describe what the process does.",
+          "entry": "evaluate",
+          "exits": [
+            "done"
+          ],
+          "routes": [
+            {
+              "from": "evaluate",
+              "to": "exit:done"
+            }
+          ],
+          "output_sources": {
+            "matches": {
+              "ref": "evaluate.outputs.matches"
+            }
+          },
+          "inputs": [
+            {
+              "name": "value",
+              "type": "integer",
+              "meaning": "Describe the input."
+            }
+          ],
+          "outputs": [
+            {
+              "name": "matches",
+              "type": "boolean",
+              "meaning": "Describe the output."
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "evaluate",
+            "name": "Apply rule",
+            "meaning": "Apply the declared rule.",
+            "expansion": "rule",
+            "role": "system",
+            "rule": "user/limit.rule.json",
+            "sources": {
+              "value": {
+                "ref": "check.inputs.value"
+              }
+            },
+            "inputs": [
+              {
+                "name": "value",
+                "type": "integer",
+                "meaning": "Describe the input."
+              }
+            ],
+            "outputs": [
+              {
+                "name": "matches",
+                "type": "boolean",
+                "meaning": "Describe the output."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

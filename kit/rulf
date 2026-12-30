@@ -1,0 +1,65 @@
+#!/bin/sh
+set -eu
+CDPATH=''
+cd "$(dirname "$0")"
+
+usage() {
+    echo 'Usage: sh rulf start | status | logs | stop' >&2
+    echo '       sh rulf ROLE ACTION [ARGS...]' >&2
+    echo 'Roles: owner author reviewer analyst cases scribe publisher' >&2
+    exit 2
+}
+studio_compose() {
+    docker compose -p rulf-k0-dp1-studio -f ./compose.yaml "$@"
+}
+case "${1-}" in
+    start|status|logs|stop)
+        [ "$#" -eq 1 ] || usage
+        case "$1" in
+            start)
+                if command -v sha256sum >/dev/null 2>&1; then
+                    sha256sum -c SHA256SUMS >/dev/null
+                else
+                    shasum -a 256 -c SHA256SUMS >/dev/null
+                fi
+                active=$(studio_compose ps -q studio)
+                if [ -n "$active" ]; then
+                    if [ "$(docker inspect -f '{{.State.Health.Status}}' "$active")" != healthy ] ||
+                       [ "$(docker inspect -f '{{.Image}}' "$active")" != "$(docker image inspect -f '{{.Id}}' rulf/k0:dp1-studio)" ] ||
+                       [ "$(docker inspect -f '{{index .Config.Labels "rulf.kit.assets"}}' "$active")" != "$(sed -n 's/^.*rulf.kit.assets="\([a-f0-9]*\)".*/\1/p' Dockerfile)" ] ||
+                       [ "$(docker inspect -f '{{index .Config.Labels "rulf.package.manifest.sha256"}}' "$active")" != "eb8cd17a7a0278ad0535a7825502c7c01bdeb5ebc8b4d79c209529457b398fb3" ]; then
+                        echo 'Existing Studio differs or is not ready. Preserve it. Check status and logs.' >&2
+                        exit 1
+                    fi
+                    echo 'A matching Studio is running. This is an existing session. Export before stopping.' >&2
+                    studio_compose ps studio
+                    exit 0
+                fi
+                base=$(sed -n '1s/^FROM //p' Dockerfile)
+                if ! docker image inspect "$base" >/dev/null; then
+                    echo "The local Docker engine must have $base. No image was pulled." >&2
+                    exit 1
+                fi
+                docker build --pull=false --network=none -t rulf/k0:dp1-studio .
+                studio_compose up -d --pull never --no-build --wait --wait-timeout 1200 studio
+                echo 'Studio ready. See README.md. Export records before stopping.'
+                ;;
+            status) studio_compose ps -a studio ;;
+            logs) studio_compose logs --no-color studio ;;
+            stop) studio_compose stop studio ;;
+        esac
+        exit 0
+        ;;
+    owner)     role_uid=10100 ;;
+    author)    role_uid=10101 ;;
+    reviewer)  role_uid=10102 ;;
+    analyst)   role_uid=10103 ;;
+    cases)     role_uid=10104 ;;
+    scribe)    role_uid=10105 ;;
+    publisher) role_uid=10106 ;;
+    *) usage ;;
+esac
+shift
+[ "$#" -gt 0 ] && [ -n "$1" ] || usage
+exec docker compose -p rulf-k0-dp1-studio -f ./compose.yaml exec -T --user "$role_uid:65534" \
+    studio python3 -IBS /opt/builders/host/client.py "$@"

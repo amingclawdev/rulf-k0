@@ -1,0 +1,26 @@
+{
+ "format": "rf-protocol/2",
+ "kind": "protocol",
+ "id": "clock_review",
+ "version": 1,
+ "name": "Incremental clock assessment",
+ "meaning": "This K0 process is for one immutable plan, one fixed verifier snapshot, observations from the named test meter and separate explicit decisions by a test custodian. No inputs can set a starting bank. These decisions affect only this instance. A digest is lowercase SHA256 of compact, key-sorted, UTF-8 JSON, ensure_ascii=False, no whitespace, no floats. The shared domain uses signed 64-bit integers, not booleans. Port types are enforced by K0. A malformed value outside the declared shapes may cause a hard refusal and cannot justify acceptance.",
+ "protocols": [],
+ "processes": [
+  "track"
+ ],
+ "rules": [
+  "begin",
+  "check",
+  "holders",
+  "plan",
+  "settle",
+  "sumup"
+ ],
+ "public": [
+  "track"
+ ],
+ "requires": {
+  "clock_review/holders.rule.json": "cc720a324af5727c74f00b41fb209465e50885fadb5f14831028fa4b418d3ccc"
+ }
+}

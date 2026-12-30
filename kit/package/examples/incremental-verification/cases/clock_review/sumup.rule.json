@@ -1,0 +1,273 @@
+{
+  "cases": [
+    {
+      "id": "exact_limit",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "meta": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ]
+        }
+      },
+      "before": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "invalid_and_late",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "meta": {
+          "round": 1,
+          "base": 0,
+          "evidence": "6a658677d22e2d8626f7c89f52948a2a05b4d4c51d1f52633e4d279c61cc6945",
+          "ok": true,
+          "limit": 10,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ]
+        }
+      },
+      "before": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "053cf94b16c8f68c159f1e9353156d63f49185592d19eede796b74dd73997cbf",
+              "peak": -1,
+              "valid": false
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "6a658677d22e2d8626f7c89f52948a2a05b4d4c51d1f52633e4d279c61cc6945",
+          "ok": true,
+          "limit": 10,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [
+            "a"
+          ],
+          "late": [
+            "z"
+          ],
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "reused_both_late",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "meta": {
+          "round": 2,
+          "base": 1,
+          "evidence": "d2ea43bac81d0e2727262f747836d4a3c8fe7105c5d4e3ff6b77b9fbacaeda72",
+          "ok": true,
+          "limit": 7,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": []
+        }
+      },
+      "before": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "d2ea43bac81d0e2727262f747836d4a3c8fe7105c5d4e3ff6b77b9fbacaeda72",
+          "ok": true,
+          "limit": 7,
+          "reused": [
+            "z",
+            "a"
+          ],
+          "changed": [],
+          "invalid": [],
+          "late": [
+            "z",
+            "a"
+          ],
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "pending_slot",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "meta": {
+          "round": 3,
+          "base": 1,
+          "evidence": "9c91919ee7b495e0a1eecc54d8c56c7f338a677d3a9e7ffca09e363034939dc9",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z"
+          ],
+          "changed": [
+            "a"
+          ]
+        }
+      },
+      "before": {
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            }
+          },
+          "todo": [
+            "a"
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "round": 3,
+          "base": 1,
+          "evidence": "9c91919ee7b495e0a1eecc54d8c56c7f338a677d3a9e7ffca09e363034939dc9",
+          "ok": true,
+          "limit": 11,
+          "reused": [
+            "z"
+          ],
+          "changed": [
+            "a"
+          ],
+          "invalid": [
+            "a"
+          ],
+          "late": [],
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "bad_batch_empty_slots",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "meta": {
+          "round": 2,
+          "base": 1,
+          "evidence": "df8b9e870b832949290848e2d0fd0d514fcf1efb1c28b665b413544b2f0b50a1",
+          "ok": false,
+          "limit": 0,
+          "reused": [],
+          "changed": []
+        }
+      },
+      "before": {
+        "work": {
+          "slots": {},
+          "todo": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "round": 2,
+          "base": 1,
+          "evidence": "df8b9e870b832949290848e2d0fd0d514fcf1efb1c28b665b413544b2f0b50a1",
+          "ok": false,
+          "limit": 0,
+          "reused": [],
+          "changed": [],
+          "invalid": [
+            "z",
+            "a"
+          ],
+          "late": [],
+          "passed": false
+        }
+      }
+    }
+  ]
+}

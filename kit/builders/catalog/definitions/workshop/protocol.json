@@ -1,0 +1,1 @@
+{"format":"rf-kernel/1","id":"workshop","kind":"protocol","meaning":"Plan and write one layer, revise members and merge changes.","name":"Workshop","processes":[],"protocols":["layers","revisions","merging"],"public":["layers","revisions","merging"],"rules":[],"version":1}

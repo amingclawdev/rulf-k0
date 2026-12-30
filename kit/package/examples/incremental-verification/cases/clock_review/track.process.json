@@ -1,0 +1,508 @@
+{
+  "cases": [
+    {
+      "id": "single_adoption",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "rounds": 1
+      },
+      "steps": {
+        "observe": {
+          "packet": {
+            "limit": 11,
+            "parts": [
+              {
+                "id": "z",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 11,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 4,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 0
+                  }
+                ]
+              },
+              {
+                "id": "a",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 0,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 8,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 0
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "confirm": {
+          "vote": "adopt",
+          "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+        }
+      },
+      "outputs": {
+        "final": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "accepted": true
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 1,
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          }
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "exit": "done"
+    },
+    {
+      "id": "custodian_holds",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "rounds": 1
+      },
+      "steps": {
+        "observe": {
+          "packet": {
+            "limit": 11,
+            "parts": [
+              {
+                "id": "z",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 11,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 4,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 0
+                  }
+                ]
+              },
+              {
+                "id": "a",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 0,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 8,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 0
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "confirm": {
+          "vote": "hold",
+          "ticket": "78875737216a7cdbe490b7dfdb688b00f0e23103c46eeeb038ec8aa6e8faddf4"
+        }
+      },
+      "outputs": {
+        "final": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        },
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "b7fb68364bd5084600054566c391c226ff2ba832557fd61873148efc857b9f04",
+          "ok": true,
+          "limit": 11,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [],
+          "late": [],
+          "passed": true
+        },
+        "accepted": false
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "581c7cf8d21481df81ee6f90ecf7879f52349382289132ee818e9993a82dea04",
+              "peak": 8,
+              "valid": true
+            }
+          },
+          "todo": []
+        }
+      },
+      "exit": "done"
+    },
+    {
+      "id": "cannot_adopt_failure",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "rounds": 1
+      },
+      "steps": {
+        "observe": {
+          "packet": {
+            "limit": 10,
+            "parts": [
+              {
+                "id": "z",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 11,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 4,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 0
+                  }
+                ]
+              },
+              {
+                "id": "a",
+                "env": "meter-v1",
+                "rows": [
+                  {
+                    "line": 1,
+                    "sent": 40,
+                    "bytes": 8,
+                    "calls": false
+                  },
+                  {
+                    "line": 1,
+                    "nanoseconds": 0,
+                    "bytes": 5,
+                    "own": 1
+                  },
+                  {
+                    "line": 2,
+                    "sent": 65,
+                    "bytes": 6,
+                    "calls": true
+                  },
+                  {
+                    "line": 2,
+                    "nanoseconds": 8,
+                    "bytes": 7,
+                    "own": 2
+                  },
+                  {
+                    "ended": 0,
+                    "bytes at most": 12,
+                    "more": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "confirm": {
+          "vote": "adopt",
+          "ticket": "f487587d7b9b6b07538e66b7db2d11e61cda0b10ae5955b0ed8b77e673dde401"
+        }
+      },
+      "outputs": {
+        "final": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        },
+        "report": {
+          "round": 1,
+          "base": 0,
+          "evidence": "6a658677d22e2d8626f7c89f52948a2a05b4d4c51d1f52633e4d279c61cc6945",
+          "ok": true,
+          "limit": 10,
+          "reused": [],
+          "changed": [
+            "z",
+            "a"
+          ],
+          "invalid": [
+            "a"
+          ],
+          "late": [
+            "z"
+          ],
+          "passed": false
+        },
+        "accepted": false
+      },
+      "after": {
+        "bank": {
+          "round": 1,
+          "accepted": 0,
+          "slots": {}
+        },
+        "work": {
+          "slots": {
+            "z": {
+              "key": "ce22c9b372a4db0796955ff306864ac2a282b99231bb385baec0d66ea1386849",
+              "peak": 11,
+              "valid": true
+            },
+            "a": {
+              "key": "053cf94b16c8f68c159f1e9353156d63f49185592d19eede796b74dd73997cbf",
+              "peak": -1,
+              "valid": false
+            }
+          },
+          "todo": []
+        }
+      },
+      "exit": "done"
+    },
+    {
+      "id": "zero_rounds_no_agent",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "rounds": 0
+      },
+      "steps": {},
+      "outputs": {
+        "final": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        },
+        "report": {},
+        "accepted": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      },
+      "exit": "invalid"
+    },
+    {
+      "id": "negative_rounds_no_agent",
+      "inputs": {
+        "ids": [
+          "z",
+          "a"
+        ],
+        "lines": 2,
+        "rounds": -1
+      },
+      "steps": {},
+      "outputs": {
+        "final": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        },
+        "report": {},
+        "accepted": false
+      },
+      "after": {
+        "bank": {
+          "round": 0,
+          "accepted": 0,
+          "slots": {}
+        }
+      },
+      "exit": "invalid"
+    }
+  ]
+}

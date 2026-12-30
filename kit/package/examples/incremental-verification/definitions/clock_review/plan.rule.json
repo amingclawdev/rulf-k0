@@ -1,0 +1,52 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "plan",
+  "name": "Plan",
+  "meaning": "Inputs ids, lines, packet. Reads bank, writes work. Require valid plan and packet with exactly one part per id in plan order as specified. A key is the digest of {\"part\":part,\"lines\":lines}. For each part reuse the bank slot only on equal key. A slot is {\"key\":key,\"peak\":maximum duration in ns or -1,\"valid\":boolean}. Retain only reused slots in work.slots. Put remaining ids in work.todo in plan order. The work record is exactly {\"slots\":...,\"todo\":...}. Outputs go (text, check if todo else sum), and meta = {\"round\":bank.round+1,\"base\":bank.accepted,\"evidence\":digest({\"ids\":ids,\"lines\":lines,\"packet\":packet}),\"ok\":true,\"limit\":packet.limit,\"reused\":[reused ids in plan order],\"changed\":[todo ids]}. Invalid batch shape gives ok false, limit 0, reused and changed empty, work both fields empty, go sum. Inner clock rows are validated by check, not by plan.",
+  "inputs": [
+   {
+    "name": "ids",
+    "type": "list",
+    "meaning": "Nonempty ordered list of distinct part ids."
+   },
+   {
+    "name": "lines",
+    "type": "integer",
+    "meaning": "Expected count of commands per part."
+   },
+   {
+    "name": "packet",
+    "type": "record",
+    "meaning": "Batch of observations submitted in plan order."
+   }
+  ],
+  "outputs": [
+   {
+    "name": "go",
+    "type": "text",
+    "meaning": "Routing outcome for this step."
+   },
+   {
+    "name": "meta",
+    "type": "record",
+    "meaning": "Basis of this assessment and the reused and changed ids."
+   }
+  ],
+  "members": [
+   {
+    "name": "bank",
+    "type": "record",
+    "meaning": "Current round, last adopted round and that round’s accepted slots for this task.",
+    "access": "read"
+   },
+   {
+    "name": "work",
+    "type": "record",
+    "meaning": "Uncommitted slots and the remaining ordered list of ids.",
+    "access": "write"
+   }
+  ]
+ }
+}

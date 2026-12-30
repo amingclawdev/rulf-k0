@@ -1,0 +1,23 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "rule",
+  "definition": {
+    "id": "meets",
+    "name": "Meets",
+    "meaning": "Return whether elapsed_ms falls in the closed interval from 0 through 5000 milliseconds. Negative durations are outside the interval.",
+    "inputs": [
+      {
+        "name": "elapsed_ms",
+        "type": "integer",
+        "meaning": "Recorded duration in milliseconds."
+      }
+    ],
+    "outputs": [
+      {
+        "name": "passed",
+        "type": "boolean",
+        "meaning": "Whether the recorded duration meets the deadline."
+      }
+    ]
+  }
+}

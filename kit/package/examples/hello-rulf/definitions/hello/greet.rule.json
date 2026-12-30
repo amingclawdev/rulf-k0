@@ -1,0 +1,23 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "rule",
+  "definition": {
+    "id": "greet",
+    "name": "Greet",
+    "meaning": "Place the literal prefix \"Hello, \" before the supplied name and the exclamation mark \"!\" after it. Preserve every character of the name without trimming or normalization.",
+    "inputs": [
+      {
+        "name": "name",
+        "type": "text",
+        "meaning": "The supplied name, exactly as typed."
+      }
+    ],
+    "outputs": [
+      {
+        "name": "greeting",
+        "type": "text",
+        "meaning": "A greeting addressed to the visitor."
+      }
+    ]
+  }
+}

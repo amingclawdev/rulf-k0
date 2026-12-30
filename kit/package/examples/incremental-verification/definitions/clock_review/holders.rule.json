@@ -1,0 +1,21 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "holders",
+  "name": "Holders",
+  "meaning": "Who hands back the steps of this package, and who brings a version of it into the store.",
+  "inputs": [],
+  "outputs": [],
+  "governs": {
+   "format": "rf-appointments/1",
+   "package": "clock_review",
+   "appointments": {
+    "hand_back": {
+     "clock_review/track.process.json#observe": "agent:meter",
+     "clock_review/track.process.json#confirm": "agent:custodian"
+    }
+   }
+  }
+ }
+}

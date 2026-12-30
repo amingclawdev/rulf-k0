@@ -1,0 +1,41 @@
+{
+ "format": "rf-kernel/1",
+ "kind": "rule",
+ "definition": {
+  "id": "check",
+  "name": "Check",
+  "meaning": "Inputs lines and packet. Reads and writes work. Inspect exactly the first id on work.todo. Rows must be lines repetitions of one send immediately followed by one whole reply, then exactly one clean trailer. Send keys line, sent, bytes, calls. Reply keys line, nanoseconds, bytes, own. Trailer keys ended, bytes at most, more. Line is consecutive from 1 on both records. Calls boolean, all other values nonnegative integers. Ended and more must both be 0. The valid slot holds the peak nanoseconds over replies, invalid always peak -1. Record that slot, preserving any prior work slots, remove that one id from todo. Outputs measured (text id) and go (text more if todo remains else sum). No changes to bank.",
+  "inputs": [
+   {
+    "name": "lines",
+    "type": "integer",
+    "meaning": "Expected count of commands per part."
+   },
+   {
+    "name": "packet",
+    "type": "record",
+    "meaning": "Batch of observations submitted in plan order."
+   }
+  ],
+  "outputs": [
+   {
+    "name": "measured",
+    "type": "text",
+    "meaning": "Id of the one part inspected."
+   },
+   {
+    "name": "go",
+    "type": "text",
+    "meaning": "Routing outcome for this step."
+   }
+  ],
+  "members": [
+   {
+    "name": "work",
+    "type": "record",
+    "meaning": "Uncommitted slots and the remaining ordered list of ids.",
+    "access": "change"
+   }
+  ]
+ }
+}

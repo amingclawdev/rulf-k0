@@ -26,6 +26,7 @@ The second example asks a different question. All three timing checks passed. **
 
 - **Browse** · [Launch Workbench](DOCKER.md#start-workbench) from a [complete checkout](DOCKER.md#get-a-complete-copy). The browser shows 10 recorded process diagrams and two local read-only tasks.
 - **Build** · Explore [grow](BUILDERS.md#grow), [expand](BUILDERS.md#expand), [update](BUILDERS.md#update) and [merge](BUILDERS.md#merge) in [Workbench](workbench/README.md#7-explore-building-contracts). Use [Studio](DOCKER.md#inspect-building-contracts) to check your local snapshots before authoring.
+- **Understand the design** · Follow a real edit through [the recursive architecture](docs/ARCHITECTURE.md), then use [convergence form](docs/CONVERGENCE-FORM.md) to decide what to check again and when to stop.
 - **Reproduce** · [Run the three examples](#run-the-three-examples) to compare incremental and full verification.
 
 [Protocol draft](kit/package/docs/PROTOCOL.md) · [Project roadmap](kit/package/docs/ROADMAP.md) · [Apache-2.0](LICENSE) · [Scope and sources](NOTICE.md)
